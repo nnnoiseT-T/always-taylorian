@@ -1,0 +1,14 @@
+target/
+dependency-reduced-pom.xml
+*.class
+.DS_Store
+.idea/
+*.iml
+.vscode/
+data/*.db
+!data/.gitkeep
+
+# SQLite runtime files
+*.db-journal
+*.db-wal
+*.db-shm
