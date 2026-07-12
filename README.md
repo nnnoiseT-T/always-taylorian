@@ -122,3 +122,12 @@ Each major domain has at least four skill focuses; each focus has one dedicated 
 | | Life Sciences for Professionals | `sunita@alwaystaylorian.edu` | `sunita123` |
 | **Alumni** | — | `0378970@sd.taylors.edu.my` | `student123` |
 | **Admin** | — | `admin@alwaystaylorian.edu` | `admin123` |
+
+## Team
+
+| GitHub | Role |
+|--------|------|
+| [nnnoiseT-T](https://github.com/nnnoiseT-T) | Member |
+| [masai007](https://github.com/masai007) | Member |
+| [ez7rx](https://github.com/ez7rx) | Member |
+
